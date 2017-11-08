@@ -1,15 +1,3 @@
-%META:TOPICINFO{author="JohnRowe" date="1401454296" format="1.1"
-reprev="1.26" version="1.26"}% %META:TOPICPARENT{name="WebHome"}% This
-is the top level page for the Torus User Manual. TwikiToPDF will
-generate the PDF version of the manual starting here.
-
-[Download
-PDF](http://www.astro.ex.ac.uk/uploads/TorusWeb/TorusUserManual.pdf)
-(you will need to supply your wiki username and password).
-
-[Generate/update PDF](http://www.astro.ex.ac.uk/cgi-bin/twiki2pdf?torus)
-(this will take a few seconds).
-
 ### Preface
 
 Exeter is home to the 3-dimensional radiative-transfer code, TORUS,
