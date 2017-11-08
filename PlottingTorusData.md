@@ -1,9 +1,3 @@
-%META:TOPICINFO{author="AliciaAarnio" date="1282839648" format="1.1"
-reprev="1.7" version="1.7"}% %META:TOPICPARENT{name="TorusUserManual"}%
-TORUS used to produce graphical output using internal PGPLOT calls, but
-these calls have now been removed in order to increase TORUS
-portability.
-
 ## Plotting images
 
 ### VTK files
@@ -16,7 +10,8 @@ include:
 
 |                  |                                                                             |  |          |                                                                                                                                                 |
 | ---------------- | --------------------------------------------------------------------------- |  | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-| **`filename`**   | **Description**                                                             |  | lucy.vtk | Overwritten with each Lucy iteration, contains crossings, deltat, dust1, etacont, etaline, fixedtemp, mesh\_quality, rho, tau, and temperature. |
+| **Filename**   | **Description**                                                             |
+| lucy.vtk | Overwritten with each Lucy iteration, contains crossings, deltat, dust1, etacont, etaline, fixedtemp, mesh\_quality, rho, tau, and temperature. |
 | bias.vtk         | Contains: chiline, mesh\_quality, and temperature.                          |
 | beforesmooth.vtk |                                                                             |
 | aftersmooth.vtk  | Contains: inflow, mesh\_quality, rho, temperature, and velocity\_magnitude. |
@@ -99,18 +94,3 @@ The creation of .dat files containing spectra is described
 [here](DustContinuumModels) (subsection Calculating SEDs). SEDs can be
 plotted using IDL with relative ease (will attach sample code here
 soon).
-
-\-- Main.AliciaAarnio - 26 Aug 2010
-
-%META:FILEATTACHMENT{name="dessingcontrol.PNG" attr="" autoattached="1"
-comment="KvisScreenShot4" date="1282838387" path="dessingcontrol.PNG"
-size="13724" user="Main.AliciaAarnio" version="1"}%
-%META:FILEATTACHMENT{name="profilewindow.PNG" attr="" autoattached="1"
-comment="KvisScreenShot3" date="1282838362" path="profilewindow.PNG"
-size="22567" user="Main.AliciaAarnio" version="1"}%
-%META:FILEATTACHMENT{name="viewcontrol\_line.PNG" attr=""
-autoattached="1" comment="KvisScreenShot2" date="1282838336"
-path="viewcontrol\_line.PNG" size="14791" user="Main.AliciaAarnio"
-version="1"}% %META:FILEATTACHMENT{name="open.PNG" attr=""
-autoattached="1" comment="KvisScreenShot1" date="1282838288"
-path="open.PNG" size="67534" user="Main.AliciaAarnio" version="1"}%
