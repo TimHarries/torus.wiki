@@ -1,6 +1,3 @@
-%META:TOPICINFO{author="BenAmberySmith" date="1423239060" format="1.1"
-version="1.2"}% %META:TOPICPARENT{name="TorusUserManual"}%
-
 ## Generating and using restart dumps
 
 Torus has the capability to write a restart dump, which is a file that
@@ -27,5 +24,3 @@ file.
 If `supernovae T` is set, the dump time is automatically changed to 10E8
 at the point of the first SN explosion. Therefore `tdump 10.E8` must be
 specified if restarting from a point post-SN.
-
-\-- Main.DavidAcreman - 20 Sep 2013
