@@ -172,5 +172,3 @@ hydrodynamics (/torus/benchmarks/hydro1d), photoionization(HII\_region,
 HII\_regionMPI) and molecular line transport (molebench). Copy your
 torus executable into a benchmark folder, run the code and check the
 results.
-
-\-- Main.DavidAcreman - 13 Feb 2009
