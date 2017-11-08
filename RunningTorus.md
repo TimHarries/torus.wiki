@@ -1,6 +1,3 @@
-%META:TOPICINFO{author="DavidAcreman" date="1450270055" format="1.1"
-version="1.4"}% %META:TOPICPARENT{name="TorusUserManual"}%
-
 ## Running torus
 
 The torus distribution contains a variety of data files such as model
