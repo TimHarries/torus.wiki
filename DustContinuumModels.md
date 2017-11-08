@@ -274,8 +274,6 @@ produces some diagnostic files.
     particular model is going to take to run, and may help with
     code/system optimization.
 
-<!-- end list -->
-
   - **`convergence_lucy.dat`** This file stores details of each
     iteration of the Lucy algorithm. The columns are the iteration
     number, the mean, maximum and minimum changes in the temperature in
@@ -288,7 +286,6 @@ produces some diagnostic files.
     is looking for a less than 1% change in the dust emissivity between
     iterations for convergence.
 
-<!-- end list -->
 
   - **`albedo.dat`** The dust albedo computed for the dust mixture. The
     column description is given in the file header.
