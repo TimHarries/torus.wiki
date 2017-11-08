@@ -2,6 +2,8 @@
 
 Welcome to the TORUS wiki! You can get to the TORUS user manual [here](./TorusUserManual.md).
 
+# Table of contents
+
 * [AtomicLine Transfer Calculations](AtomicLineTransferCalculations.md)
 * [Benchmark Testing](BenchmarkTesting.md)
 * [Building Torus](BuildingTorus.md)
