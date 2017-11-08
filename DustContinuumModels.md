@@ -1,6 +1,3 @@
-%META:TOPICINFO{author="DavidAcreman" date="1385727172" format="1.1"
-version="1.18"}% %META:TOPICPARENT{name="TorusUserManual"}%
-
 # Dust Continuum Models
 
 ## Introduction
@@ -296,20 +293,12 @@ produces some diagnostic files.
   - **`albedo.dat`** The dust albedo computed for the dust mixture. The
     column description is given in the file header.
 
-<!-- end list -->
-
   - **`info_grid.dat`** Details about the size, depth, number of cells
     etc in the AMR grid
-
-<!-- end list -->
 
   - **`lucy.vtk`** Visualization data for the grid output at the end of
     each iteration.
 
-<!-- end list -->
-
   - **`lucy_grid_tmp.dat`** The grid is dumped after each iteration in
     case the code crashes, the computer goes down, or there's a nuclear
     attack etc.
-
-\-- Main.TimHarries - 07 May 2010
