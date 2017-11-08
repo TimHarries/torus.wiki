@@ -29,7 +29,7 @@ and OpenMP), `single` (no parallelism), `all` (build multiple
 executables all types of parallelism)). For example to build Torus using
 OpenMP run the command
 
-`buildtorus openmp`
+`./buildtorus openmp`
 
 The executable will appear in the bin directory in the top level of the repository. 
 
