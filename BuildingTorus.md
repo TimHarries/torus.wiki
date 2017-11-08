@@ -20,17 +20,18 @@ being developed and building with gfortran gives better performance.
 
 ### Using the build script
 
-In the `scripts` directory there is a build script called
-`buildtorus.sh`. The script will make an educated guess at how to build
+There is a build script (buildtorus) which will make an educated guess at how to build
 Torus using either the Intel (`ifort`) or GNU (`gfortran`) Fortran
-compilers. To build Torus run the script from a directory which contains
-the Torus source directory. The script takes one argument which
-describes the type of parallelism to use (`openmp`, `mpi`, `hybrid` (MPI
+compilers. To build Torus run the script from the top level directory of the 
+repository (i.e. the directory which contains the src directory. The script takes 
+one argument which describes the type of parallelism to use (`openmp`, `mpi`, `hybrid` (MPI
 and OpenMP), `single` (no parallelism), `all` (build multiple
 executables all types of parallelism)). For example to build Torus using
 OpenMP run the command
 
-`./torus/scripts/buildtorus.sh openmp`
+`buildtorus.sh openmp`
+
+The executable will appear in the bin directory in the top level of the repository. 
 
 The default is to build with support for FITS files so you will need to
 have a FITS library available. If you the build is having trouble
