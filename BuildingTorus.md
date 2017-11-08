@@ -1,15 +1,9 @@
-%META:TOPICINFO{author="DavidAcreman" date="1508878363" format="1.1"
-version="1.26"}% %META:TOPICPARENT{name="TorusUserManual"}%
-
 ## Getting the Torus code
 
-The Torus code is managed using [SVN](http://subversion.apache.org/). To
+The Torus code is managed using [git](https://git-scm.com/). To
 download the code from the repository type:
 
-svn checkout --username USERNAME
-https://repository.astro.ex.ac.uk/torus/trunk/torus/
-
-where USERNAME is your username on **`mail.astro.ex.ac.uk`**.
+`git clone https://tjharrie@bitbucket.org/tjharries/torus.git`
 
 ## Compilers
 
