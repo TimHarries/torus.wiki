@@ -1,6 +1,3 @@
-%META:TOPICINFO{author="BenAmberySmith" date="1423236894" format="1.1"
-version="1.16"}% %META:TOPICPARENT{name="TorusUserManual"}%
-
 ## Creating a parameters file
 
 The parameters file basically consists of a list of keywords and
@@ -178,8 +175,8 @@ The size of the AMR mesh is give by **`amrgridsize`** which refers to
 the full extent of the root cell. The distance is given in units of
 10^10 cm, which are the general code units for distance. The centre of
 the AMR mesh is assumed to be at (0, 0, 0) for the three-d cases and
-(r`amrgridsize/2, z=0) for the 2-d cylindrical mode. The centre of the
-grid can be chosen by specifying one or more of ==amrgridcentrex=`,
+(r=**`amrgridsize`**/2, z=0) for the 2-d cylindrical mode. The centre of the
+grid can be chosen by specifying one or more of **`amrgridcentrex`**,
 **`amrgridcentrey`** and **`amrgridcentrez`**.
 
 The cell depth in TORUS is measured from 1 for the root cell to N where
@@ -256,19 +253,13 @@ select the type of calculation they wish to perform:
     al. (2010) is used. If **`atomicphysics T`** then a comoving frame
     algorithm is employed.
 
-<!-- end list -->
-
   - Radiative equilibrium **`radeq T`**. This requires that
     **`dustphysics T`** and uses the Monte-Carlo radiative equilibrium
     method of Lucy (1999).
 
-<!-- end list -->
-
   - Photoionization equilibrium **`photoion eq`**. Solves
     photoionization equilibrium including thermal equilibrium using a
     method similar to that of Ercolano xxxx. Dust may be included.
-
-<!-- end list -->
 
   - Hydrodynamics **`hydrodynamics T`**. This solves hydrodynamics using
     a TVD scheme and superbee flux-limiter.
@@ -281,5 +272,3 @@ optionally followed by the name of your parameters file (if it is not
 called parameters.dat). For example you can use the command
 `torus.openmp check mypar.dat` to check a parameters file called
 `mypar.dat` using a torus executable called `torus.openmp`.
-
-\-- Main.TimHarries - 07 May 2010
