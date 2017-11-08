@@ -1,10 +1,8 @@
-%META:TOPICINFO{author="BenAmberySmith" date="1401801533" format="1.1"
-reprev="1.6" version="1.6"}% %META:TOPICPARENT{name="TorusUserManual"}%
 TORUS is a radiation transfer and radiation-hydrodynamics code developed
 by Tim Harries and co-workers. Originally developed at St. Andrews and
 UCL the code developers are now primarily based at the University of
 Exeter in the sunny southwest of the UK near the English
-Riviera\<sup\>1\</sup\>.
+Riviera <sup>1<\sup>.
 
 The basic philosophy of TORUS is one of flexibility. The code has a
 basic infrastructure that includes the AMR mesh scheme (first developed
@@ -22,7 +20,7 @@ and molecular line formation in star forming clusters.
 
 As of today (3rd June 2014) the code consists of approximately 180000
 lines of Fortran 2003. The code itself is written to fairly tight coding
-guidelines, and should be fairly readable - although it is admittedly
+guidelines, and should be readable - although it is admittedly
 sparsely commented we use self-explanatory variable and subroutine names
 as much as possible. The code also makes extensive use of fortran
 modules, and is compiled using a standard Gnu makefile. The code is
@@ -62,13 +60,6 @@ Tim Harries
 
 6th January 2011
 
-\<sup\>1\</sup\> *May I ask what you expected to see out of a Torquay
+<sup>1</sup> *May I ask what you expected to see out of a Torquay
 hotel bedroom window? Sydney Opera House, perhaps? The Hanging Gardens
 of Babylon? Herds of wildebeest sweeping majestically...?* Basil Fawlty
-
-\-- Main.DavidAcreman - 13 Feb 2009
-
-%META:FILEATTACHMENT{name="protostar.tif" attachment="protostar.tif"
-attr="" comment="AMR mesh showing accretion onto a T Tauri star"
-date="1294397189" path="protostar.tif" size="2475062"
-stream="protostar.tif" user="Main.TimHarries" version="1"}%
