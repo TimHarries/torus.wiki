@@ -34,7 +34,7 @@ OpenMP run the command
 The executable will appear in the bin directory in the top level of the repository. 
 
 The default is to build with support for FITS files so you will need to
-have a FITS library available. If you the build is having trouble
+have a FITS library available. If the build is having trouble
 finding the FITS library try putting a symbolic link to cfitsio in your
 home directory or see below for more details of how to install the FITS
 library.
