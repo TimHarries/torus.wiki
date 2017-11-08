@@ -28,5 +28,3 @@ you have called your parameters file something different (e.g.
 `$ /my-path-to-torus/torus.xxx mymodel.dat`
 
 will run torus on mymodel.dat
-
-\-- Main.TimHarries - 24 Aug 2010
