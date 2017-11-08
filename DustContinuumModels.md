@@ -30,9 +30,10 @@ The following table gives details of the different grain chemistries
 currently
 coded:
 
-|                 |                 |  |             |                               |
-| --------------- | --------------- |  | ----------- | ----------------------------- |
-| **`graintype`** | **Description** |  | draine\_sil | Draine (2003) silicate grains |
+|                 |                 |  
+| --------------- | --------------- |  
+| **`graintype`** | **Description** | 
+| draine\_sil | Draine (2003) silicate grains |
 
 Alternatively you can provide your own grain optical constants in a text
 file. This file must have three space-delimited columns (Wavelength
