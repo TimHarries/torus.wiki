@@ -5,32 +5,23 @@ download the code from the repository type:
 
 `git clone https://tjharrie@bitbucket.org/tjharries/torus.git`
 
-## Compilers
-
-Torus is known to build using the freely available
-[gfortran](http://gcc.gnu.org/fortran/) compiler and the commercial
-[Intel Fortran
-compiler](http://software.intel.com/en-us/articles/intel-fortran-compiler-professional-edition-for-linux-documentation/).
-These compilers are routinely used to run Torus so you can expect them
-to run typical configurations successfully. [g95](http://www.g95.org/)
-has been removed from the Torus test suite as the compiler is no longer
-being developed and building with gfortran gives better performance.
-
 ## Building Torus
 
 ### Using the build script
 
-There is a build script (buildtorus) which will make an educated guess at how to build
+There is a build script which will make an educated guess at how to build
 Torus using either the Intel (`ifort`) or GNU (`gfortran`) Fortran
 compilers. Run the script from the top level directory of the 
-repository e.g. to check the Torus code out of the repository and build an executable you 
-can run the following three commands: 
+repository, for example to check the Torus code out of the repository 
+and build an executable you can run the following three commands: 
 
 `git clone https://tjharrie@bitbucket.org/tjharries/torus.git`
 
 `cd torus`
 
 `./buildtorus`
+
+This will create an executable file called `torus.openmp` in the `bin` directory
 
 By default the script will build with OpenMP which enables Torus to run in parallel using cores which share memory (e.g. on a server, laptop or one node of a cluster). 
 The script can take one argument which describes the type of parallelism to use (`openmp`, `mpi`, `hybrid` (MPI
@@ -40,7 +31,7 @@ MPI parallelism run the command
 
 `./buildtorus mpi`
 
-The executable will appear in the bin directory in the top level of the repository. 
+In this case the executable will appear in the bin directory in the top level of the repository with the name `torus.mpi`. 
 
 The default is to build with support for FITS files so you will need to
 have a FITS library available. If the build is having trouble
@@ -58,6 +49,13 @@ machine (typically an HPC system). System specific options (e.g.
 compiler flags) are specified in the Makefile so you should not need to
 set these up, unless you are using a new compiler or you want to tailor
 the build for your specific machine.
+
+Torus is known to build using the freely available
+[gfortran](http://gcc.gnu.org/fortran/) compiler and the commercial
+[Intel Fortran
+compiler](http://software.intel.com/en-us/articles/intel-fortran-compiler-professional-edition-for-linux-documentation/).
+These compilers are routinely used to run Torus so you can expect them
+to run typical configurations successfully. 
 
 The environment variable `SYSTEM` is used to tell the Makefile which
 configuration to use. For example to use the `gfortran` configuration
