@@ -10,7 +10,7 @@ Transport of Radiation Using Stokes.
 
 ## Building Torus
 
-\* [How to build Torus](BuildingTorus)
+  - [How to build Torus](BuildingTorus)
 
 ## Running Torus
 
