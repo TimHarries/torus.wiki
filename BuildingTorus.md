@@ -170,8 +170,16 @@ follows:
 
 Assuming that you complete compilation without error messages, you can
 check that your torus executable is doing the right thing using the
-benchmark tests that torus runs on an nightly basis. The parameter files
-and scripts to check the test results are located at
+benchmark tests that torus runs on an nightly basis. 
+
+If you have built the torus.openmp executable using the build script (as 
+described above) then you can just type
+
+`runbench`
+
+This will run the circumstellar disc benchmark in a directory called "run". 
+
+The parameter files and scripts to check the test results are located at
 
     /torus/benchmarks/
 
