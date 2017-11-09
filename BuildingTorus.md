@@ -175,9 +175,9 @@ benchmark tests that torus runs on an nightly basis.
 If you have built the torus.openmp executable using the build script (as 
 described above) then you can just type
 
-`runbench`
+`./runbench nbody`
 
-This will run the circumstellar disc benchmark in a directory called "run". 
+This will run the nbody benchmark in a directory called "run". 
 
 The parameter files and scripts to check the test results are located at
 
