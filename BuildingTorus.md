@@ -22,14 +22,23 @@ being developed and building with gfortran gives better performance.
 
 There is a build script (buildtorus) which will make an educated guess at how to build
 Torus using either the Intel (`ifort`) or GNU (`gfortran`) Fortran
-compilers. To build Torus using the script run the script from the top level directory of the 
-repository (i.e. the directory which contains the src directory). The script takes 
-one argument which describes the type of parallelism to use (`openmp`, `mpi`, `hybrid` (MPI
+compilers. Run the script from the top level directory of the 
+repository e.g. to check the Torus code out of the repository and build an executable you 
+can run the following three commands: 
+
+`git clone https://tjharrie@bitbucket.org/tjharries/torus.git`
+
+`cd torus`
+
+`./buildtorus`
+
+By default the script will build with OpenMP which enables Torus to run in parallel using cores which share memory (e.g. on a server, laptop or one node of a cluster). 
+The script can take one argument which describes the type of parallelism to use (`openmp`, `mpi`, `hybrid` (MPI
 and OpenMP), `single` (no parallelism), `all` (build multiple
 executables all types of parallelism)). For example to build Torus using
-OpenMP run the command
+MPI parallelism run the command
 
-`./buildtorus openmp`
+`./buildtorus mpi`
 
 The executable will appear in the bin directory in the top level of the repository. 
 
