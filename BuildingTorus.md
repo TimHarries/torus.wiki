@@ -17,7 +17,7 @@ compilers. Run the script from the top level directory of the
 repository, for example to check the Torus code out of the repository 
 and build an executable you can run the following three commands: 
 
-`git clone https://tjharrie@bitbucket.org/tjharries/torus.git`
+`git clone https://<username>@bitbucket.org/tjharries/torus.git`
 
 `cd torus`
 
