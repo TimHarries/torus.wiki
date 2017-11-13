@@ -3,7 +3,9 @@
 The Torus code is managed using [git](https://git-scm.com/). To
 download the code from the repository type:
 
-`git clone https://tjharrie@bitbucket.org/tjharries/torus.git`
+`git clone https://<username>@bitbucket.org/tjharries/torus.git`
+
+where `<username>` is your bitbucket.org username.
 
 ## Building Torus
 
