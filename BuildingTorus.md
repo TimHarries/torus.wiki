@@ -5,7 +5,10 @@ download the code from the repository type:
 
 `git clone https://<username>@bitbucket.org/tjharries/torus.git`
 
-where `<username>` is your bitbucket.org username.
+where `<username>` is your bitbucket.org username. You will also need the TORUS data files which are in a different repository:
+
+`git clone https://<username>@bitbucket.org/tjharries/torusdata.git`
+
 
 ## Building Torus
 
