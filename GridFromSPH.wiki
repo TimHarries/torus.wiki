@@ -1,7 +1,4 @@
-%META:TOPICINFO{author="DavidAcreman" date="1508924097" format="1.1"
-version="1.16"}% %META:TOPICPARENT{name="TorusUserManual"}%
-
-# Generating Torus grids from SPH data
+= Generating Torus grids from SPH data =
 
 The Torus AMR grid can be set up from density, temperature and velocity
 fields derived from SPH particles. This can either be from an SPH dump
@@ -66,32 +63,30 @@ If the SPH simulation included chemistry then you can set
 `convertrhotohi T` to convert the total density to HI density and store
 this on the AMR grid (e.g. if you are generating a 21cm data cube from a
 run with chemistry). If the SPH run included chemistry, and you want to
-store CO and H2 information on the Torus grid, then set `sphwithchem T`.
-If you are reading in H2 or CO data from an ASCII dump file it is
-possible to specify which column to use for the H2/CO fraction with the
-parameters `ih2frac` and `iCOfrac`
+store molecular abundance and H2 information on the Torus grid, then set `sphwithchem T`.
+If you are reading in H2 or abundance data from an ASCII dump file it is
+possible to specify which column to use for the H2 fraction and molecular abundance with the
+parameters `sphh2col` and `sphmolcol` respectively. 
 
 If you find that building the grid from SPH particles is taking a long
 time this can be speeded up by running in parallel. To do this you need
 to use the `gfortran` compiler and run the make command with the
 `sph2grid_parallel=yes` option.
 
-| **Parameter** | **Default value** | **Description** | |
-sphdatafilename | None | Name of file containing SPH data | |
-inputFileFormat | ascii | Format of SPH file (ascii, binary, clump,
-ascii-gadget or gadet2) | | limitscalar | 1000.0 | Maximum mass per cell
-(g) | | limittwo | 0.0 | Density contrast splitting condition | |
-doVelocitySplit | False | Split grid on velocity contrast | |
-sphonepercell | False | Split if there is more than one particle in an
-AMR cell | | sphNormLimit | 0.5 | Normalise by sum of weights above this
-threshold | | kerneltype | 0 | 0 is exponential,1 is spline | |
-hcritPercentile | 0.80 | Percentile for hcrit | | hmaxPercentile | 0.99
-| Percentile for hmax | | discardsinks | false | Sink particles are not
-stored | | convertrhotohi | false | Convert total density to HI density
-| | sphwithchem | false | Store CO and H2 information | | ih2frac | 11 |
-Column of ASCII file which contains H2 fraction | | iCOfrac | 15 |
-Column of ASCII file which contains CO fraction | | sphdensitycut | -1.0
-| Exclude particles below density threshold (SPH code units). Currently
-for ASCII files only |
-
-\-- Main.DavidAcreman - 13 Feb 2009
+| **Parameter**   | **Default value** | **Description**                  |
+| sphdatafilename | None              | Name of file containing SPH data |
+| inputFileFormat | ascii             | Format of SPH file (ascii, binary, clump, ascii-gadget or gadet2) | 
+| limitscalar     | 1000.0  | Maximum mass per cell (g) | 
+| limittwo        | 0.0 | Density contrast splitting condition |
+| doVelocitySplit | False | Split grid on velocity contrast |
+| sphonepercell   | False | Split if there is more than one particle in an AMR cell |
+| sphNormLimit    | 0.5 | Normalise by sum of weights above this threshold |
+| kerneltype      | 0 | 0 is exponential,1 is spline |
+| hcritPercentile | 0.80 | Percentile for hcrit |
+| hmaxPercentile  | 0.99 | Percentile for hmax | 
+| discardsinks    | false | Sink particles are not stored |
+| convertrhotohi  | false | Convert total density to HI density |
+| sphwithchem     | false | Store CO and H2 information | 
+| sphh2col        | 11 | Column of ASCII file which contains H2 fraction | 
+| sphmolcol       | 15 | Column of ASCII file which contains CO fraction | 
+| sphdensitycut | -1.0 | Exclude particles below density threshold (SPH code units). Currently for ASCII files only |
