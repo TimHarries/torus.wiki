@@ -21,7 +21,6 @@ Welcome to the TORUS wiki! You can get to the TORUS user manual [here](./TorusUs
 * [Grid From SPH](GridFromSPH.md)
 * [Home](Home.md)
 * [Hydrodynamics](Hydrodynamics.md)
-* [Known Problems](KnownProblems.md)
 * [Molecular Line Models](MolecularLineModels.md)
 * [Old Hydro Notes](OldHydroNotes.md)
 * [Optimization](Optimization.md)
