@@ -34,7 +34,6 @@ Welcome to the TORUS wiki! You can get to the TORUS user manual [here](./TorusUs
 * [SPH-Torus](SPH-Torus.md)
 * [Shakara Geometry](ShakaraGeometry.md)
 * [TTauri Geometry](TTauriGeometry.md)
-* [Torus DeveopmentPlans](TorusDeveopmentPlans.md)
 * [Torus Files](TorusFiles.md)
 * [Torus Gui](TorusGui.md)
 * [Torus Guinea Pig Notes](TorusGuineaPigNotes.md)
