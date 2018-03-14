@@ -37,7 +37,6 @@ Welcome to the TORUS wiki! You can get to the TORUS user manual [here](./TorusUs
 * [Torus Files](TorusFiles.md)
 * [Torus Gui](TorusGui.md)
 * [Torus Guinea Pig Notes](TorusGuineaPigNotes.md)
-* [Torus On Zen](TorusOnZen.md)
 * [Torus Output Files](TorusOutputFiles.md)
 * [Torus Overview](TorusOverview.md)
 * [Torus RH](TorusRH.md)
