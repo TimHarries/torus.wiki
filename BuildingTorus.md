@@ -78,22 +78,18 @@ Alternatively you can set this environment variable in your `.cshrc` or
 The this table describes the supported SYSTEM types which provide
 generic configurations for particular compilers:
 
-| **SYSTEM** | **Description** |
-
-|          |                                                 |
-| -------- | ----------------------------------------------- |
-| gfortran | The GNU gfortran compiler (gcc.gnu.org/fortran) |
-| ifort    | The intel compiler                              |
+| SYSTEM    | Description                                       |
+| :-------- | :-----------------------------------------------: |
+| gfortran  | The GNU gfortran compiler (gcc.gnu.org/fortran)   |
+| ifort     | The intel compiler                                |
 
 The this table describes the currently supported SYSTEM types relating
 to specific machines:
 
-| **SYSTEM** | **Description**
-|
-
-|            |                                                   |  |      |                                                        |
-| ---------- | ------------------------------------------------- |  | ---- | ------------------------------------------------------ |
-| complexity | The Leicester Dirac system AKA complexity cluster |  | isca | Intel MPI compiler on the Exeter University HPC system |
+| SYSTEM      | Description| 
+| :---------- | :-------------------------------------------------:    | 
+| complexity  | The Leicester Dirac system AKA complexity cluster      |  
+| isca        | Intel MPI compiler on the Exeter University HPC system |
 
 You can now go into the torus directory and build the code
 
