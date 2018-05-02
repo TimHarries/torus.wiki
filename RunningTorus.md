@@ -1,16 +1,15 @@
 ## Running torus
 
-The torus distribution contains a variety of data files such as model
+The torusdata git repository contains  a variety of data files such as model
 atmospheres, grain refractive indices and stellar evolution tracks.
-These are stored in the "data" subdirectory of the torus distribution.
 In order for the code to access these the environment variables
 **`TORUS_DATA`** must be set e.g. in csh and tcsh
 
-`setenv TORUS_DATA /mypathtotorus/torus/data`
+`setenv TORUS_DATA /mypathtotorus/torusdata`
 
 for bash and similar shells use
 
-`export TORUS_DATA=/mypathtotorus/torus/data`
+`export TORUS_DATA=/mypathtotorus/torusdata`
 
 Once you have compiled the code you will have an executable called
 `torus.xxx` where `xxx` is defined by your **`SYSTEM`** type (e.g.
