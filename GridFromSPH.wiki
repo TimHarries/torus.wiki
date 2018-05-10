@@ -73,6 +73,9 @@ time this can be speeded up by running in parallel. To do this you need
 to use the gfortran compiler and run the make command with the
 ##sph2grid_parallel=yes## option.
 
+You can select an alternative method for choosing particles to include in the kernel summation using the 
+##sphToGridSimple## parameter. When this parameter is true all particles within q<3 are considered for inclusion in the kernel summation (although the spline kernel is zero beyond q=2). This calculation is parallelised with OpenMP but is still likely to be slower than the default method and is included for comparison purposes. 
+
 | **Parameter**   | **Default value** | **Description**                  |
 | sphdatafilename | None              | Name of file containing SPH data |
 | inputFileFormat | ascii             | Format of SPH file (ascii, binary, clump, ascii-gadget or gadet2) | 
@@ -82,6 +85,7 @@ to use the gfortran compiler and run the make command with the
 | sphonepercell   | False | Split if there is more than one particle in an AMR cell |
 | sphNormLimit    | 0.5 | Normalise by sum of weights above this threshold |
 | kerneltype      | 0 | 0 is exponential,1 is spline |
+| sphToGridSimple | false | Consider all particles within q<3 in kernel summation|
 | hcritPercentile | 0.80 | Percentile for hcrit |
 | hmaxPercentile  | 0.99 | Percentile for hmax | 
 | discardsinks    | false | Sink particles are not stored |
