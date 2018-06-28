@@ -167,7 +167,7 @@ follows:
 5.  Build the library: `make`
 6.  Install the library: `make install`
 
-Newer versions of the cfitsio library require a -lcurl flag at link time. If your build fails then try adding curlflag=yes to the make command.
+Newer versions of the cfitsio library require a -lcurl flag at link time. If your build fails then try adding curlflag=yes to the buildtorus command: `./buildtorus curlflag=yes`.
 
 ## Testing your build
 
