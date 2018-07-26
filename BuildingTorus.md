@@ -1,14 +1,20 @@
 ## Getting the Torus code
 
 The Torus code is managed using [git](https://git-scm.com/). To
-download the code from the repository type:
+download the latest version of the code from the repository type:
 
-`git clone https://<username>@bitbucket.org/tjharries/torus.git`
+`git clone https://<username>@bitbucket.org:tjharries/torus.git`
 
 where `<username>` is your bitbucket.org username. You will also need the TORUS data files which are in a different repository:
 
-`git clone https://<username>@bitbucket.org/tjharries/torusdata.git`
+`git clone https://<username>@bitbucket.org:tjharries/torusdata.git`
 
+If you prefer to use a stable version of Torus (rather than the latest version) then you need to check out Torus and switch to the required version e.g.
+```
+git clone git@bitbucket.org:tjharries/torus.git
+cd torus
+git checkout v4.0
+```
 
 ## Building Torus
 
@@ -17,14 +23,15 @@ where `<username>` is your bitbucket.org username. You will also need the TORUS 
 There is a build script which will make an educated guess at how to build
 Torus using either the Intel (`ifort`) or GNU (`gfortran`) Fortran
 compilers. Run the script from the top level directory of the 
-repository, for example to check the Torus code out of the repository 
-and build an executable you can run the following three commands: 
+repository, for example to check out Torus version 4.0 from the repository 
+and build an executable you can run the following commands: 
 
-`git clone https://<username>@bitbucket.org/tjharries/torus.git`
-
-`cd torus`
-
-`./buildtorus`
+```
+git clone https://<username>@bitbucket.org:tjharries/torus.git
+cd torus
+git checkout v4.0
+./buildtorus
+```
 
 This will create an executable file called `torus.openmp` in the `bin` directory
 
@@ -92,11 +99,11 @@ to specific machines:
 | isca        | Intel MPI compiler on the Exeter University HPC system |
 
 You can now go into the torus directory and build the code
-
+```
     cd torus
     make depends
     make
-
+```
 Several options can be passed to the make process. Firstly there are
 options controlling the parallelisation:
 
@@ -133,9 +140,9 @@ These options are useful when developing code:
 
 For example to build torus without linking to the cfitsio libraries and
 with debug flags enabled use
-
+```
     make cfitsio=no debug=yes
-
+```
 You may need to remove all files from a previous build and start from
 scratch (for example if you have previously compiled with debug flags
 and need to recompile without debug flags). The Makefile has an option
