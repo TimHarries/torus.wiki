@@ -197,10 +197,7 @@ etc.
 The following non-exhaustive list provides the most commonly used
 geometries in TORUS:
 
-| **Geometry** | **Description**
-|
-
-|            |                                                             |
+| Geometry   | Description                                                 |
 | ---------- | ----------------------------------------------------------- |
 | molbench   | The molecular benchmark test of xxxx                        |
 | benchmark  | The Pascucci (2004) disc benchmark                          |
