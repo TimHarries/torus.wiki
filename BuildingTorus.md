@@ -195,6 +195,4 @@ The parameter files and scripts to check the test results are located at
 
 The tests themselves cover different aspects of the code including
 hydrodynamics (/torus/benchmarks/hydro1d), photoionization(HII\_region,
-HII\_regionMPI) and molecular line transport (molebench). Copy your
-torus executable into a benchmark folder, run the code and check the
-results.
+HII\_regionMPI) and molecular line transport (molebench).
