@@ -226,10 +226,7 @@ exclusive (for example molecular physics and atomic physics). Setting
 any of these keywords to true will then mean that a further subset of
 keywords must be specified, which are detailed later.
 
-| **Physics** | **Description**
-|
-
-|                  |                                                        |
+| Physics | Description |
 | ---------------- | ------------------------------------------------------ |
 | dustphysics      | This will include dust emission/absorption processes   |
 | molecularphysics | This will include molecular opacities                  |
