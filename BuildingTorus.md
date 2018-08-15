@@ -1,4 +1,4 @@
-## Getting the Torus code
+# Getting the Torus code
 
 The Torus code is managed using [git](https://git-scm.com/). To
 download the latest version of the code from the repository type:
@@ -16,9 +16,9 @@ cd torus
 git checkout v4.0
 ```
 
-## Building Torus
+# Building Torus
 
-### Using the build script
+## Method 1: Using the build script
 
 There is a build script which will make an educated guess at how to build
 Torus using either the Intel (`ifort`) or GNU (`gfortran`) Fortran
@@ -51,7 +51,7 @@ finding the FITS library try putting a symbolic link to cfitsio in your
 home directory or see below for more details of how to install the FITS
 library.
 
-### Using the Makefile
+## Method 2: Using the Makefile
 
 The Torus repository contains a Makefile which can be used to build the
 code for a number of different systems. There are generic systems, which
@@ -148,7 +148,7 @@ scratch (for example if you have previously compiled with debug flags
 and need to recompile without debug flags). The Makefile has an option
 to clean up files from the previous build `make clean`
 
-### FITS library
+## FITS library
 
 By default Torus will try to link with the [FITS
 library](http://heasarc.gsfc.nasa.gov/docs/software/fitsio/fitsio.html).
@@ -176,7 +176,7 @@ follows:
 
 Newer versions of the cfitsio library require a -lcurl flag at link time. If your build fails then try adding curlflag=yes to the buildtorus command: `./buildtorus curlflag=yes`.
 
-## Testing your build
+# Testing your build
 
 Assuming that you complete compilation without error messages, you can
 check that your torus executable is doing the right thing using the
