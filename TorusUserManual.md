@@ -1,4 +1,4 @@
-### Preface
+## Preface
 
 Exeter is home to the 3-dimensional radiative-transfer code, TORUS,
 which is either an acronym for Transport of Radiation Under Sobolev, or
@@ -64,5 +64,3 @@ Transport of Radiation Using Stokes.
 
   - [A list of Torus papers in the scientific literature with ADS
     links](TorusPublications)
-
-\-- Main.DavidAcreman - 13 Feb 2009
