@@ -35,7 +35,7 @@ git checkout v4.0
 ```
 This will create an executable file called `torus.openmp` which can be found in the `bin` directory. 
 
-By default the script will build an executable compiled with OpenMP which enables Torus to run in parallel using cores which share memory (e.g. on a server, laptop or one node of a cluster). The script can an argument which describes the type of parallelism to use (`openmp`, `mpi`, `hybrid` (MPI
+By default the script will build an executable compiled with OpenMP which enables Torus to run in parallel using cores which share memory (e.g. on a server, laptop or one node of a cluster). The script can take an argument which describes the type of parallelism to use (`openmp`, `mpi`, `hybrid` (MPI
 and OpenMP), `single` (no parallelism), `all` (build multiple
 executables all types of parallelism)). For example to build Torus using
 MPI parallelism run the command
