@@ -2,7 +2,7 @@ TORUS is a radiation transfer and radiation-hydrodynamics code developed
 by Tim Harries and co-workers. Originally developed at St. Andrews and
 UCL the code developers are now primarily based at the University of
 Exeter in the sunny southwest of the UK near the English
-Riviera <sup>1<\sup>.
+Riviera[^1].
 
 The basic philosophy of TORUS is one of flexibility. The code has a
 basic infrastructure that includes the AMR mesh scheme (first developed
@@ -60,6 +60,6 @@ Tim Harries
 
 6th January 2011
 
-<sup>1</sup> *May I ask what you expected to see out of a Torquay
+[^1]: *May I ask what you expected to see out of a Torquay
 hotel bedroom window? Sydney Opera House, perhaps? The Hanging Gardens
 of Babylon? Herds of wildebeest sweeping majestically...?* Basil Fawlty
