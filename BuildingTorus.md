@@ -18,37 +18,35 @@ git checkout v4.0
 
 # Building Torus
 
+Torus can be built using the supplied build script (see method 1 below) which should make building Torus easier, particularly if you are not familiar with make files. You can also use the make file directly if you prefer (see method 2 below)
+
 ## Method 1: Using the build script
 
-There is a build script which will make an educated guess at how to build
+The build script will make an educated guess at how to build
 Torus using either the Intel (`ifort`) or GNU (`gfortran`) Fortran
-compilers. Run the script from the top level directory of the 
-repository, for example to check out Torus version 4.0 from the repository 
-and build an executable you can run the following commands: 
-
+compilers (you will need one of these two compilers to be available). 
+The build script should be run from the top level directory of the repository, 
+for example to check out and build Torus version 4.0 run the following commands: 
 ```
 git clone https://<username>@bitbucket.org:tjharries/torus.git
 cd torus
 git checkout v4.0
 ./buildtorus
 ```
+This will create an executable file called `torus.openmp` which can be found in the `bin` directory. 
 
-This will create an executable file called `torus.openmp` in the `bin` directory
-
-By default the script will build with OpenMP which enables Torus to run in parallel using cores which share memory (e.g. on a server, laptop or one node of a cluster). 
-The script can take one argument which describes the type of parallelism to use (`openmp`, `mpi`, `hybrid` (MPI
+By default the script will build an executable compiled with OpenMP which enables Torus to run in parallel using cores which share memory (e.g. on a server, laptop or one node of a cluster). The script can an argument which describes the type of parallelism to use (`openmp`, `mpi`, `hybrid` (MPI
 and OpenMP), `single` (no parallelism), `all` (build multiple
 executables all types of parallelism)). For example to build Torus using
 MPI parallelism run the command
-
-`./buildtorus mpi`
-
+```
+./buildtorus mpi
+```
 In this case the executable will appear in the bin directory in the top level of the repository with the name `torus.mpi`. 
 
 The default is to build with support for FITS files so you will need to
 have a FITS library available. If the build is having trouble
-finding the FITS library try putting a symbolic link to cfitsio in your
-home directory or see below for more details of how to install the FITS
+finding the FITS library see below for more details of how to install the FITS
 library.
 
 ## Method 2: Using the Makefile
@@ -107,28 +105,29 @@ You can now go into the torus directory and build the code
 Several options can be passed to the make process. Firstly there are
 options controlling the parallelisation:
 
-| Option |        Description         |      Default      | Notes |
-| :----- | :------------------------: | :---------------: | :---: |
-| mpi    | Build with MPI parallelism | Depends on SYSTEM |       |
+| Option |        Description            |      Default      |
+| :----- | :------------------------:    | :---------------: |
+| mpi    | Build with MPI parallelism    | Depends on SYSTEM |
+| openmp | Build with OpenMP parallelism | No                |
 
 The following options include or exclude major functionality from Torus.
 Excluding parts of the code will reduce compile time and may reduce
 memory use (e.g. Building without the photoion or sph options excludes
 some statically allocated octal components.
 
-| Option   |       Description       | Default | Notes |
-| :------- | :---------------------: | ------: | :---: |
-| hydro    |  Include hydrodynamics  |     yes |       |
-| photoion | Include photoionisation |     yes |       |
-| atomic   | Include atomic physics  |     yes |       |
+| Option   |       Description       | Default  |
+| :------- | :---------------------: | :------: |
+| hydro    | Include hydrodynamics   |     yes  |
+| photoion | Include photoionisation |     yes  |
+| atomic   | Include atomic physics  |     yes  |
 
 These options govern linking to external
 libraries:
 
-| Option  |                       Description                        | Default | Notes |
-| :------ | :------------------------------------------------------: | ------: | :---: |
-| cfitsio |               Link with cfitsio libraries                |     yes |       |
-| hdf     | Build with hdf5 support required for reading flash dumps |      no |       |
+| Option  |                       Description                        | Default  |
+| :------ | :------------------------------------------------------: | :------: |
+| cfitsio |               Link with cfitsio libraries                |     yes  |
+| hdf     | Build with hdf5 support required for reading flash dumps |      no  |
 
 These options are useful when developing code:
 
