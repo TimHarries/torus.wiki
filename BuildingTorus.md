@@ -24,7 +24,7 @@ Torus can be built using the supplied build script (see method 1 below) which sh
 
 The build script will make an educated guess at how to build
 Torus using either the Intel (`ifort`) or GNU (`gfortran`) Fortran
-compilers (you will need one of these two compilers to be available). 
+compilers (you will need at least one of these two compilers to be available). 
 The build script should be run from the top level directory of the repository, 
 for example to check out and build Torus version 4.0 run the following commands: 
 ```
@@ -43,6 +43,8 @@ MPI parallelism run the command
 ./buildtorus mpi
 ```
 In this case the executable will appear in the bin directory in the top level of the repository with the name `torus.mpi`. 
+
+If the executable has built successfully then you can proceed to the "Testing your build" section. 
 
 ## Method 2: Using the Makefile
 
@@ -81,7 +83,7 @@ generic configurations for particular compilers:
 | SYSTEM    | Description                                       |
 | :-------- | :-----------------------------------------------: |
 | gfortran  | The GNU gfortran compiler (gcc.gnu.org/fortran)   |
-| ifort     | The intel compiler                                |
+| ifort     | The Intel compiler                                |
 
 The this table describes the currently supported SYSTEM types relating
 to specific machines:
@@ -148,9 +150,9 @@ Torus needs access to the [cfitsio library](http://heasarc.gsfc.nasa.gov/docs/so
 When using the make file directly different SYSTEMs will make different assumptions about where the FITS
 library is located. Typically the make file will look in either your
 home directory `(/home/username/cfitsio/lib)` or a standard location
-such as `/usr/local/lib` or `/usr/lib`. If you know where the FITS library is located, but it is not being found, try setting the `LIBRARY_PATH` environment variable to the directory which contains `libcfitsio.a`. If need to build your own FITS library you can use the `buildcfitsio.sh` from the scripts directory. 
+such as `/usr/local/lib` or `/usr/lib`. If you know where the FITS library is located, but it is not being found, try setting the `LIBRARY_PATH` environment variable to the directory which contains `libcfitsio.a`. If need to build your own FITS library you can use `buildcfitsio.sh` from the scripts directory. 
 
-Newer versions of the cfitsio library require a -lcurl flag to be included in the link command. This should be handled automatically by the build script but may need to be added to the make command if you are using the make file directly e.g. `make curlflag=yes`.
+Newer versions of the cfitsio library require a `-lcurl` flag to be included in the link command. This should be handled automatically by the build script but may need to be added to the make command if you are using the make file directly e.g. `make curlflag=yes`.
 
 # Testing your build
 
