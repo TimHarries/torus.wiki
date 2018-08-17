@@ -44,10 +44,7 @@ MPI parallelism run the command
 ```
 In this case the executable will appear in the bin directory in the top level of the repository with the name `torus.mpi`. 
 
-The default is to build with support for FITS files so you will need to
-have a FITS library available. If the build is having trouble
-finding the FITS library see below for more details of how to install the FITS
-library.
+Torus needs access to the cfitsio library in order to write images and data cubes to FITS files. If the build script cannot find a cfitsio library then it will try to download and build one for you.
 
 ## Method 2: Using the Makefile
 
@@ -150,29 +147,15 @@ to clean up files from the previous build `make clean`
 
 By default Torus will try to link with the [FITS
 library](http://heasarc.gsfc.nasa.gov/docs/software/fitsio/fitsio.html).
+
 Different SYSTEMs make different assumptions about where the FITS
 library is located, but typically the build will look in either your
-home directory (`/home/username/cfitsio/lib)` or a default location
-(e.g. `/usr/local/lib` or `/usr/lib`).
-
-If you know where the FITS library is, but the Torus build is not
+home directory `(/home/username/cfitsio/lib)` or a standard location
+such as `/usr/local/lib` or `/usr/lib`. If you know where the FITS library is located, but the Torus build is not
 finding it, try setting the `LIBRARY_PATH` environment variable to the
 directory which contains `libcfitsio.a`.
 
-If you can't find a `libcfitsio.a` file then you can build your own as
-follows:
-
-1.  Download the source code: `ftp`
-    `ftp://heasarc.gsfc.nasa.gov/software/fitsio/c/cfitsio_latest.tar.gz`
-2.  Unpack the source code: `tar zxvf cfitsio_latest.tar.gz`
-3.  Move into the directory which contains the cfitsio source code: `cd
-    cfitsio`
-4.  Configure the build: `./configure --prefix=${HOME}/cfitsio`. On a
-    Mac use `./configure --prefix=${HOME}/cfitsio CC=cc`
-5.  Build the library: `make`
-6.  Install the library: `make install`
-
-Newer versions of the cfitsio library require a -lcurl flag at link time. If your build fails then try adding curlflag=yes to the buildtorus command: `./buildtorus curlflag=yes`.
+If need to build your own FITS library you can use the `buildcfitsio.sh` from the scripts directory. Newer versions of the cfitsio library require a -lcurl flag at link time. If your build fails then try adding curlflag=yes to the buildtorus command: `./buildtorus curlflag=yes`.
 
 # Testing your build
 
