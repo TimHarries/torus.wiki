@@ -141,7 +141,7 @@ scratch (for example if you have previously compiled with debug flags
 and need to recompile without debug flags). The Makefile has an option
 to clean up files from the previous build `make clean`
 
-## FITS library
+# Troubleshooting: FITS library
 
 Torus needs access to the [cfitsio library](http://heasarc.gsfc.nasa.gov/docs/software/fitsio/fitsio.html) in order to write images and data cubes to FITS files. If the build script cannot find a cfitsio library then it will try to download and build one for you.
 
