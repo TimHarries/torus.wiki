@@ -44,8 +44,6 @@ MPI parallelism run the command
 ```
 In this case the executable will appear in the bin directory in the top level of the repository with the name `torus.mpi`. 
 
-Torus needs access to the cfitsio library in order to write images and data cubes to FITS files. If the build script cannot find a cfitsio library then it will try to download and build one for you.
-
 ## Method 2: Using the Makefile
 
 The Torus repository contains a Makefile which can be used to build the
@@ -145,17 +143,14 @@ to clean up files from the previous build `make clean`
 
 ## FITS library
 
-By default Torus will try to link with the [FITS
-library](http://heasarc.gsfc.nasa.gov/docs/software/fitsio/fitsio.html).
+Torus needs access to the [cfitsio library](http://heasarc.gsfc.nasa.gov/docs/software/fitsio/fitsio.html) in order to write images and data cubes to FITS files. If the build script cannot find a cfitsio library then it will try to download and build one for you.
 
-Different SYSTEMs make different assumptions about where the FITS
-library is located, but typically the build will look in either your
+When using the make file directly different SYSTEMs will make different assumptions about where the FITS
+library is located. Typically the make file will look in either your
 home directory `(/home/username/cfitsio/lib)` or a standard location
-such as `/usr/local/lib` or `/usr/lib`. If you know where the FITS library is located, but the Torus build is not
-finding it, try setting the `LIBRARY_PATH` environment variable to the
-directory which contains `libcfitsio.a`.
+such as `/usr/local/lib` or `/usr/lib`. If you know where the FITS library is located, but it is not being found, try setting the `LIBRARY_PATH` environment variable to the directory which contains `libcfitsio.a`. If need to build your own FITS library you can use the `buildcfitsio.sh` from the scripts directory. 
 
-If need to build your own FITS library you can use the `buildcfitsio.sh` from the scripts directory. Newer versions of the cfitsio library require a -lcurl flag at link time. If your build fails then try adding curlflag=yes to the buildtorus command: `./buildtorus curlflag=yes`.
+Newer versions of the cfitsio library require a -lcurl flag to be included in the link command. This should be handled automatically by the build script but may need to be added to the make command if you are using the make file directly e.g. `make curlflag=yes`.
 
 # Testing your build
 
