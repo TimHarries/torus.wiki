@@ -3,7 +3,7 @@
 The current stable version of Torus is version 4.0. To check out a copy of Torus v4.0 run the following commands:
 
 ```
-git clone git@bitbucket.org/tjharries/torus.git
+git clone git@bitbucket.org:tjharries/torus.git
 cd torus
 git checkout v4.0
 ```
