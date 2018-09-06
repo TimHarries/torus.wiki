@@ -9,7 +9,7 @@ where `<username>` is your bitbucket.org username. You will also need to downloa
 
 `git clone https://<username>@bitbucket.org/tjharries/torusdata.git`
 
-You will need to tell TORUS where to find its data by setting the TORUS_DATA environment variable. For example if the Torus data directory is /home/me/myTorusStuff/torusdata then run
+You will need to tell TORUS where to find its data by setting the TORUS_DATA environment variable. For example if the Torus data directory is `/home/me/myTorusStuff/torusdata` then run
 `export TORUS_DATA=/home/me/myTorusStuff/torusdata`
 or
 `setenv TORUS_DATA /home/me/myTorusStuff/torusdata`
