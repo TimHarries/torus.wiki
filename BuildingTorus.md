@@ -17,7 +17,7 @@ depending on your shell.
 
 If you prefer to use a stable version of Torus (rather than the latest version) then you need to check out Torus and switch to the required version e.g.
 ```
-git clone git@bitbucket.org:tjharries/torus.git
+git clone https://<username>@bitbucket.org/tjharries/torus.git
 cd torus
 git checkout v4.0
 ```
