@@ -19,7 +19,7 @@ If you prefer to use a stable version of Torus (rather than the latest version) 
 ```
 git clone https://<username>@bitbucket.org/tjharries/torus.git
 cd torus
-git checkout v4.0
+git checkout v4.0.1
 ```
 
 # Building Torus
@@ -32,11 +32,11 @@ The build script will make an educated guess at how to build
 Torus using either the Intel (`ifort`) or GNU (`gfortran`) Fortran
 compilers (you will need at least one of these two compilers to be available). 
 The build script should be run from the top level directory of the repository, 
-for example to check out and build Torus version 4.0 run the following commands: 
+for example to check out and build Torus version 4.0.1 run the following commands: 
 ```
 git clone https://<username>@bitbucket.org:tjharries/torus.git
 cd torus
-git checkout v4.0
+git checkout v4.0.1
 ./buildtorus
 ```
 This will create an executable file called `torus.openmp` which can be found in the `bin` directory. 
