@@ -22,7 +22,7 @@ As of today (3rd June 2014) the code consists of approximately 180000
 lines of Fortran 2003. The code itself is written to fairly tight coding
 guidelines, and should be readable - although it is admittedly
 sparsely commented we use self-explanatory variable and subroutine names
-as much as possible. The code also makes extensive use of fortran
+as much as possible. The code also makes extensive use of Fortran
 modules, and is compiled using a standard Gnu makefile. The code is
 parallelized using both MPI and OMP, and can uses these parallel
 sections either separately or in a hybrid mode. Most physics modules
@@ -31,7 +31,7 @@ have quite low communication overhead.
 TORUS has been compiled on a wide variety of system architectures. We
 regularly run the code at Exeter using **`ifort`** and compile the code
 nightly using **`gfortran`** and **`nagfor`**. A nightly test suite
-(developed by Dave A) is run from the subversion repository ensuring
+(developed by Dave A) is run from the bitbucket repository ensuring
 that the current repository version at least compiles and runs basic
 benchmarks for radiative equilibrium, molecular statistical equilibrium
 and hydrodynamics (a Sod shock tube test).
@@ -39,9 +39,9 @@ and hydrodynamics (a Sod shock tube test).
 We rely very little on external libraries. If you want to have your
 output files as FITS (which we recommend) then you need to have the
 cfitsio library installed and in your linking path when compiling. You
-need MPI libraries (we use the intel one or openMPI here) if you want to
+need MPI libraries (we use the Intel one or OpenMPI here) if you want to
 use the MPI parallelization, and you need an OMP-directive compatible
-fortran compiler to access the OMP or hybrid modes. Visualization of the
+Fortran compiler to access the OMP or hybrid modes. Visualization of the
 torus models can be achieved via any suitable 3rd party program that can
 read the VTK format files that TORUS produces (we prefer visit here, but
 paraview can be good too).
