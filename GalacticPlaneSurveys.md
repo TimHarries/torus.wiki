@@ -24,14 +24,16 @@ file.
 Next you need to describe the size and axis ranges of the data cube.
 These parameters are summarised in the following table
 
-| **Parameter** | **Default value** | **Description** | | centrevecx |
-None | Galactic longitude of the centre of the cube | | centrevecy |
-None | Galactic latitude of the centre of the cube | | npixels | None |
-Number of pixels in l and b dimensions | | imageside | None | Size of
-cube in the latitude (b) dimension (degrees) | | cubeaspectratio | 1.0 |
-Aspect ratio (l/b) | | maxVel | None | Maximum velocity channel (km/s) |
-| minVel | -maxVel | Minimum velocity channel (km/s) | | nv | None |
-Number of velocity channels |
+| **Parameter**   | **Default value** | **Description** |
+|-----------------|-------------------|-----------------|
+| centrevecx      | None              | Galactic longitude of the centre of the cube |
+| centrevecy      | None              | Galactic latitude of the centre of the cube  | 
+| npixels         | None              | Number of pixels in l and b dimensions       |
+| imageside       | None              | Size of cube in the latitude (b) dimension (degrees) |
+| cubeaspectratio | 1.0               | Aspect ratio (l/b)                           | 
+| maxVel          | None              | Maximum velocity channel (km/s)              |
+| minVel          | -maxVel           | Minimum velocity channel (km/s)              | 
+| nv              | None              | Number of velocity channels                  |
 
 A number of parameters are required to describe where the observer is
 located (i.e. location within the Torus grid), and what velocity the
@@ -45,12 +47,10 @@ the required values in **`intDeltaVx`**, **`intDeltaVy`** and
 **`intDeltaVz`**.
 
 | **Parameter** | **Default value** | **Description** |
-
-|            |        |                              |
-| ---------- | ------ | ---------------------------- |
-| intPosX    | 0.0    | x-postion of observer        |
-| intPosY    | 2.2e12 | y-position of observer       |
-| intDeltaVz | 0.0    | Additional x-velocity (km/s) |
+| --------------| ------ | ---------------------------- |
+| intPosX       | 0.0    | x-postion of observer        |
+| intPosY       | 2.2e12 | y-position of observer       |
+| intDeltaVz    | 0.0    | Additional x-velocity (km/s) |
 
 There are some parameters which describe how the ray trace is carried
 out. Setting **`densitysubsample T`** makes Torus use a linear
@@ -65,10 +65,11 @@ want to increase the line width by adding a specified "turbulent"
 velocity then this can be set using the vturb parameter. If this is not
 added then the line width will be the thermal line width.
 
-| **Parameter** | **Default value** | **Description** | |
-densitysubsample | False | Use a linear interpolation to determine
-density | | nSubpixels | 1 | Number of ray traces per pixel | | vturb |
-0.0 | Turbulent velocity (km/s) |
+| **Parameter**    | **Default value** | **Description** | 
+|------------------|-------------------|------------------|
+| densitysubsample | False             | Use a linear interpolation to determine density |
+| nSubpixels       | 1                 | Number of ray traces per pixel | 
+| vturb            | 0.0               | Turbulent velocity (km/s) |
 
 Lastly there are some parameters to control the data cubes which are
 written out. `datacubefile` specifies a suffix (e.g. gal.fits) which
@@ -78,10 +79,11 @@ additional output. **`splitCubes`** writes out the positive and negative
 components of the ray trace separately, which is relevant when looking
 for self-absorption, and **`wantTau`** writes out an optical depth cube.
 
-| **Parameter** | **Default value** | **Description** | | datacubefile |
-None | File name suffix | | splitCubes | False | Write out positive and
-negative components separately | | wantTau | False | Write out optical
-depth cube |
+| **Parameter** | **Default value** | **Description** |
+|---------------|-------------------|-----------------|
+| datacubefile  | None              | File name suffix | 
+| splitCubes    | False | Write out positive and negative components separately | 
+| wantTau       | False | Write out optical depth cube |
 
 ## Column density calculations
 
@@ -99,12 +101,12 @@ the value of convertRhoToHI).
 If you are using an SPH run with chemistry information then some care is
 needed when setting the values of **`convertRhoToHI`** and
 **`sphWithChem`**. If you are generating a 21cm cube then use
-**`convertRhoToHI T`** and **`sphWithChem F==; this uses HI density for
+**`convertRhoToHI T`** and **`sphWithChem F`**; this uses HI density for
 calculating emissivity and opacity but does not store CO information. If
-you are generating CO cubes then use ==convertRhoToHI F`** and
-**`sphWithChem T==; this stores CO data but doesn't convert total
+you are generating CO cubes then use **`convertRhoToHI F`** and
+**`sphWithChem T`**; this stores CO data but doesn't convert total
 density to HI density (which is better for density sub-sampling). When
-calculating column density only (i.e. the ==nv 1`** option) then use
+calculating column density only (i.e. the **`nv 1`** option) then use
 **`sphWithChem T`** to store CO data and set **`convertRhoToHI`**
 according to what you require in the third column density file.
 
