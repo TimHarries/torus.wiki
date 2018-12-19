@@ -57,5 +57,4 @@ Transport of Radiation Using Stokes.
 
 ## Torus input parameters
 
-  - [A list of Torus input parameters](InputParameters)
   - [Unit Directory](UnitDirectory)
