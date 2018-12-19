@@ -2,7 +2,7 @@
 
 The torusdata git repository contains  a variety of data files such as model
 atmospheres, grain refractive indices and stellar evolution tracks.
-In order for the code to access these the environment variables
+In order for the code to access these the environment variable
 **`TORUS_DATA`** must be set e.g. in csh and tcsh
 
 `setenv TORUS_DATA /mypathtotorus/torusdata`
