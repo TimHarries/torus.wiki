@@ -1,6 +1,3 @@
-%META:TOPICINFO{author="DavidAcreman" date="1501496610" format="1.1"
-version="1.5"}% %META:TOPICPARENT{name="TorusUserManual"}%
-
 # Galactic Plane Surveys
 
 ## Overview
@@ -131,5 +128,3 @@ it is recommended to build with **`atomic=no hydro=no photoion=no
 xray=no`**. This will reduce the memory use slightly, due to excluding
 statically allocated octal components, and reduce the time taken to
 build an executable.
-
-\-- Main.DavidAcreman - 16 Sep 2013
