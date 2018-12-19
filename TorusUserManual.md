@@ -59,8 +59,3 @@ Transport of Radiation Using Stokes.
 
   - [A list of Torus input parameters](InputParameters)
   - [Unit Directory](UnitDirectory)
-
-## Torus Publications
-
-  - [A list of Torus papers in the scientific literature with ADS
-    links](TorusPublications)
