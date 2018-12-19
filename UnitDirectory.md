@@ -1,6 +1,3 @@
-%META:TOPICINFO{author="ThomasHaworth" date="1314282374" format="1.1"
-version="1.3"}% %META:TOPICPARENT{name="TorusUserManual"}%
-
 # Unit Directory
 
 It is now possible to specify the units for certain variables in
