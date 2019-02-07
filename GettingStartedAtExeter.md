@@ -13,4 +13,4 @@ First load a module to make the Intel compilers available by running the command
 
 `module load intel`
 
-Then follow the [instructions for building Torus](https://bitbucket.org/tjharries/torus/wiki/BuildingTorus).
+Then follow the [instructions for building Torus](./BuildingTorus).
