@@ -7,4 +7,10 @@ Firstly you will need access to the Torus bitbucket repository which contains th
 If you need access to Isca (the university's High Performance Computing
 system) then email the Isca support team (<isca-support@exeter.ac.uk>).
 
-\-- Main.DavidAcreman - 26 Jul 2017
+## Building TORUS on Isca
+
+First load a module to make the Intel compilers available by running the command:
+
+`module load intel`
+
+Then follow the [instructions for building Torus](https://bitbucket.org/tjharries/torus/wiki/BuildingTorus).
