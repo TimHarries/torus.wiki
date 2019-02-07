@@ -2,6 +2,8 @@
 
 Welcome to the TORUS wiki! You can get to the TORUS user manual [here](./TorusUserManual.md).
 
+If you are new to Torus and are based at Exeter University you may find the page on [getting started with TORUS at Exeter](./GettingStartedAtExeter.md) useful.
+
 # Table of contents
 
 * [AtomicLine Transfer Calculations](AtomicLineTransferCalculations.md)
@@ -49,7 +51,6 @@ Welcome to the TORUS wiki! You can get to the TORUS user manual [here](./TorusUs
 * [Torus Stable Versions](TorusStableVersions.md)
 * [Torus Test Suite](TorusTestSuite.md)
 * [Torus User Manual](TorusUserManual.md)
-* [Torus With Openmp](TorusWithOpenmp.md)
 * [Triangle Mesh](TriangleMesh.md)
 * [Unit Directory](UnitDirectory.md)
 * [Using Branches](UsingBranches.md)
