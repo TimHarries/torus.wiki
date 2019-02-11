@@ -11,6 +11,6 @@ system) then email the Isca support team (<isca-support@exeter.ac.uk>).
 
 First load a module to make the Intel compilers available by running the command:
 
-`module load intel`
+`module load CFITSIO`
 
 Then follow the [instructions for building Torus](./BuildingTorus).
