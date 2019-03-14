@@ -1,6 +1,3 @@
-%META:TOPICINFO{author="TimHarries" date="1294764952" format="1.1"
-version="1.4"}% %META:TOPICPARENT{name="TorusUserManual"}%
-
 ## Protoplanetary disc geometry
 
 Use the **`shakara`** geometry to set up a flared protostellar disc. The
@@ -9,10 +6,7 @@ table below. If a gap (low density annulus) is specified then the mass
 of the disc (integrated over the disc volume) will not match
 **`mdisc`**.
 
-| **Parameter** | **Units** | **Description**
-|
-
-|                 |                          |                                                |
+| Parameter       | Units                    | Description                                    |
 | --------------- | ------------------------ | ---------------------------------------------- |
 | mdisc           | solar masses             | The total mass of the disc (gas plus dust)     |
 | alphadisc       |                          | Disc density goes as r^-alpha                  |
