@@ -1,6 +1,3 @@
-%META:TOPICINFO{author="JoshHamilton" date="1423496519" format="1.1"
-reprev="1.6" version="1.6"}% %META:TOPICPARENT{name="TorusUserManual"}%
-
 ## Defining radiation sources
 
 The torus grid may be illuminated by one or more radiation sources
@@ -56,18 +53,16 @@ In some modes each source will be defined by a surface across which the
 temperature (and therefore surface brightness) can vary. This is useful
 to simulate accretion hot spots for example.
 
-| **Parameter** | **Units** | **Description**
-|
-
-|             |                   |                                                                                    |  |           |         |                                  |
-| ----------- | ----------------- | ---------------------------------------------------------------------------------- |  | --------- | ------- | -------------------------------- |
-| nsource     |                   | The number of radiation sources                                                    |  | sourcepos | 10^10cm | (x,y,z) coordinate of the source |
-| mass        | solar masses      | The source mass                                                                    |
-| radius      | solar radii       | The source radius                                                                  |
-| teff        | K                 | The source effective temeprature                                                   |
-| contflux    |                   | SED distribution, either **`blackbody`**, **`kurucz`**, **`tlusty`** or a filename |
-| metallicity | solar metallicity | default is 1.0, other options are 0.5 or 2.0. Only works with tlusty grids.        |
-| readstars   |                   | Read in stars from **`inputstar.dat`**                                             |
-| nstar       |                   | Number of stars to read in                                                         |
+| Parameter   | Units   | Description             |
+| ---------   | ------- | -------------------------------- |
+| nsource     |         | The number of radiation sources             |  
+| sourcepos   | 10^10cm | (x,y,z) coordinate of the source            |
+| mass        | solar masses      | The source mass                   |
+| radius      | solar radii       | The source radius                 |
+| teff        | K                 | The source effective temeprature  |
+| contflux    |           | SED distribution, either **`blackbody`**, **`kurucz`**, **`tlusty`** or a filename |
+| metallicity | solar metallicity | default is 1.0, other options are 0.5 or 2.0. Only works with tlusty grids |
+| readstars   |                   | Read in stars from **`inputstar.dat`**                                     |
+| nstar       |                   | Number of stars to read in                                                 |
 
 \-- Main.TimHarries - 06 Jan 2011 -- Main.JoshHamilton - 25 Nov 2014
