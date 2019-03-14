@@ -1,12 +1,12 @@
 # ttauri geometry
 
-Setting =geometry ttauri= provides a geometry for protostellar accretion and outflow. This geometry can be
+Setting `geometry ttauri` provides a geometry for protostellar accretion and outflow. This geometry can be
 broken down into three components:
 
    * The magnetosphere. A dipole magnetosphere that can have a dipole offset compared to the rotation axis (always the z-direction). The footprints of the magnetospheric accretion stream produce hotspots on the surface of the protostar (assumed to be source number one, placed at the origin).
 
    * The disc wind. A bipolar-style outflow whose direction and launch annulus can be altered (per 
-[Knigge et al., 1995](http://adsabs.harvard.edu/abs/1995MNRAS.273..225K).
+[Knigge et al., 1995](http://adsabs.harvard.edu/abs/1995MNRAS.273..225K)).
 
    * A dusty accretion disc. This is a standard alpha disc with a curved (Isella and Natta style) inner rim.
 
