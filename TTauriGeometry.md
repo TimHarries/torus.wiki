@@ -1,13 +1,12 @@
-%META:TOPICINFO{author="AliciaAarnio" date="1488167990" format="1.1" version="1.8"}%
-%META:TOPICPARENT{name="TorusUserManual"}%
----++ ttauri geometry
+# ttauri geometry
 
-Setting ==geometry ttauri== provides a geometry for protostellar accretion and outflow. This geometry can be
+Setting =geometry ttauri= provides a geometry for protostellar accretion and outflow. This geometry can be
 broken down into three components:
 
    * The magnetosphere. A dipole magnetosphere that can have a dipole offset compared to the rotation axis (always the z-direction). The footprints of the magnetospheric accretion stream produce hotspots on the surface of the protostar (assumed to be source number one, placed at the origin).
 
-   * The disc wind. A bipolar-style outflow whose direction and launch annulus can be altered (per [[http://adsabs.harvard.edu/abs/1995MNRAS.273..225K][Knigge et al., 1995]]). 
+   * The disc wind. A bipolar-style outflow whose direction and launch annulus can be altered (per 
+[Knigge et al., 1995](http://adsabs.harvard.edu/abs/1995MNRAS.273..225K).
 
    * A dusty accretion disc. This is a standard alpha disc with a curved (Isella and Natta style) inner rim.
 
@@ -15,10 +14,11 @@ Each component can be present/absent from the geometry. Radiative equilibrium ca
 pure hydrogen can be solved for the  wind and magnetosphere. Subsequently data cubes for particular line transitions can be calculated, along with
 emission line spectra. The continuum emission  from the inner rim can be included as a boundary condition for the radiation field.
 
----++ Magnetosphere parameters
+## Magnetosphere parameters
 
-| *Parameter*  | *Units* | *Description*  |
-| ttaurimag |              | Set to T to include a T Tauri magnetosphere  |
+| Parameter  | Units | Description  |
+|------------|-------|---------------|
+| ttaurimag  |       | Set to T to include a T Tauri magnetosphere  |
 | mdotpar1 | solar masses per year| The accretion rate |
 | ttaurirstar  | solar radii                       | The radius of the protostar (must be same as radius1) |
 | ttaurimstar | solar masses                 | The mass of the protostar (must be the  same as mass1) |
@@ -44,10 +44,11 @@ emission line spectra. The continuum emission  from the inner rim can be include
 | curtainsphi2e | degrees | Second accretion curtain, end angle phi |
 
 
----++ Disc wind parameters
+## Disc wind parameters
 
-| *Parameter*  | *Units* | *Description*  |  
-| ttauriwind      |             | Set to T to add a disc wind |
+| Parameter  | Units | Description  |  
+|------------|-------|--------------|
+| ttauriwind |       | Set to T to add a disc wind |
 | DW_theta       | degrees | Launch angle for wind (90 is perpendicular to disc) |
 | DW_Twind      | Kelvin    | Isothermal temperature of the wind |
 | DW_Tmax | K | Temperature of disc at inner radius |
@@ -62,24 +63,25 @@ emission line spectra. The continuum emission  from the inner rim can be include
 | DW_Rmax      | ttaurirouter/stellar radii | Maximum radius for launch annulus |
 | DW_d | DW_Rmin/stellar radii | Wind source displacement radius | 
 
----++ Dusty disc parameters 
+## Dusty disc parameters 
 
-| *Parameter*  | *Units* | *Description*  |  
-| ttauridisc         |               | Set to T to add a dusty alpha disc |
-| rinner               | stellar radii | The inner disc radius |
-| router               | AU | The outer disc radius |
-| rsub                 | stellar radii | Sublimation radius |
-| disctemp          | K | Disc temperature inside sublimation radius |
-| discpower        |    | Disc temperature power law index inside  sub radius |
-| height              | AU | The disc  scale height at 100 AU |
-| mdisc               | solar masses | The disc mass |
-| alphadisc         |    | The density goes as rho^-alpha |
-| betadisc           |    | The scaleheight goes as h^beta |
-| epsilon             |    | ratio of Planck mean opacity at stellar and inner disc temperatures |
-| ttauriwarp | | Set to T to include warped disc around magnetosphere |
-| hoverr | | Warped disc H/R |
+| Parameter  | Units | Description  |  
+|------------|-------|---------------|
+| ttauridisc |               | Set to T to add a dusty alpha disc |
+| rinner     | stellar radii | The inner disc radius |
+| router     | AU | The outer disc radius |
+| rsub       | stellar radii | Sublimation radius |
+| disctemp   | K | Disc temperature inside sublimation radius |
+| discpower  |    | Disc temperature power law index inside  sub radius |
+| height     | AU | The disc  scale height at 100 AU |
+| mdisc      | solar masses | The disc mass |
+| alphadisc  |    | The density goes as rho^-alpha |
+| betadisc   |    | The scaleheight goes as h^beta |
+| epsilon    |    | ratio of Planck mean opacity at stellar and inner disc temperatures |
+| ttauriwarp |    | Set to T to include warped disc around magnetosphere |
+| hoverr     |    | Warped disc H/R |
 | midplanetemp | K | Blackbody Disc temperature inside sub radius |
-| midplanepower | | Blackbody disc power law index inside sub radius |
+| midplanepower |  | Blackbody disc power law index inside sub radius |
 
 
 -- Main.TimHarries - 11 Jan 2011
