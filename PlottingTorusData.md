@@ -4,13 +4,12 @@
 
 Output of grid data for plotting may now be made using calls to vtk\_mod
 subroutines, which produce [VTK format
-files](http://www.vtk.org/pdf/file-formats.pdf). VTK files produced by
+files](https://vtk.org/wp-content/uploads/2015/04/file-formats.pdf). VTK files produced by
 Torus on the fly
 include:
 
-|                  |                                                                             |  |          |                                                                                                                                                 |
-| ---------------- | --------------------------------------------------------------------------- |  | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Filename**   | **Description**                                                             |
+| Filename   | Description                                                             |
+|----------------|-------------------|
 | lucy.vtk | Overwritten with each Lucy iteration, contains crossings, deltat, dust1, etacont, etaline, fixedtemp, mesh\_quality, rho, tau, and temperature. |
 | bias.vtk         | Contains: chiline, mesh\_quality, and temperature.                          |
 | beforesmooth.vtk |                                                                             |
