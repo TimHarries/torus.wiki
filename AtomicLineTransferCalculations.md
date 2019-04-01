@@ -1,6 +1,3 @@
-%META:TOPICINFO{author="DavidAcreman" date="1384189827" format="1.1"
-reprev="1.3" version="1.3"}% %META:TOPICPARENT{name="TorusUserManual"}%
-
 # Atomic Line Transfer Calculations
 
 Setting **`atomicphysics T`** in the parameters file will allow the user
