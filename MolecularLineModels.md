@@ -107,7 +107,7 @@ astronomical (e.g. RA/DEC) spatial axes.
 To make this easy, I've implemented a parameter (defaulting to F) that
 will give you casa-friendly cubes
 
-\== ALMA T ==
+`ALMA T` 
 
 in your input deck will give you cubes with spectral axes of Hz, RA/DEC
 spatial axes and intensities in Jy/pixel. You can also specify
