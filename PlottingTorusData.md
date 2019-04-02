@@ -32,9 +32,7 @@ model run:
 
 Clicking **View** will open this window:
 
-  - KvisScreenShot2: \<br /\> \<img
-    src="%ATTACHURLPATH%/viewcontrol\_line.PNG"
-    alt="viewcontrol\_line.PNG" width='462' height='273' /\>
+![view.png](https://bitbucket.org/repo/4pgjrk6/images/3139638770-view.png)
 
 Once **Profile Mode** is changed from "none" to any other option, a
 profile viewing window will pop up (see next image for example). To view
