@@ -1,7 +1,3 @@
-%META:TOPICINFO{author="TomDouglas" date="1449137774" format="1.1"
-reprev="1.15" version="1.15"}%
-%META:TOPICPARENT{name="TorusUserManual"}%
-
 # Photoionization Models
 
 ## Domain Decomposed Photoionization Models
