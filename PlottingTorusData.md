@@ -28,8 +28,7 @@ calculations](AtomicLineTransferCalculations) section) effectively. The
 following is an example of the fits output of an atomic line transfer
 model run:
 
-  - KvisScreenShot1: \<br /\> \<img src="%ATTACHURLPATH%/open.PNG"
-    alt="open.PNG" width='523' height='616' /\>
+![open.png](https://bitbucket.org/repo/4pgjrk6/images/2882535575-open.png)
 
 Clicking **View** will open this window:
 
