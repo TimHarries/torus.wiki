@@ -2,11 +2,7 @@
 
 ### VTK files
 
-Output of grid data for plotting may now be made using calls to vtk\_mod
-subroutines, which produce [VTK format
-files](https://vtk.org/wp-content/uploads/2015/04/file-formats.pdf). VTK files produced by
-Torus on the fly
-include:
+Output of grid data for plotting may now be made using calls to vtk\_mod subroutines, which produce [VTK format files](https://vtk.org/wp-content/uploads/2015/04/file-formats.pdf). VTK files produced by Torus on the fly include:
 
 | Filename   | Description                                                             |
 |----------------|-------------------|
@@ -16,9 +12,7 @@ include:
 | aftersmooth.vtk  | Contains: inflow, mesh\_quality, rho, temperature, and velocity\_magnitude. |
 | rho.vtk          | Contains: inflow, mesh\_quality, rho, temperature, velocity\_magnitude.     |
 
-VTK files can be plotted with the [VisIt Visualization
-Tool](https://wci.llnl.gov/codes/visit/). You may also like to try
-[paraview](http://www.paraview.org/).
+VTK files can be plotted with the [VisIt Visualization Tool](https://wci.llnl.gov/codes/visit/). You may also like to try [paraview](http://www.paraview.org/).
 
 ### FITS images
 
@@ -74,14 +68,10 @@ Once "enable" is checked, select display settings as desired.
     image. After a moment, the averaged line profile within your defined
     region will appear in the profile window.
 
-<!-- end list -->
-
   - **kvis** can also generate movies- click **Movie** in the view
     control window. The default setting is for the X-Y plane to be the
     "slice direction," with the movie progressing through z values in
     the data cube (in our case, velocities).
-
-<!-- end list -->
 
   - The scroll wheel on the mouse can be used to zoom in/out in the main
     display window, and control+left click-drag can be used to define a
@@ -91,5 +81,4 @@ Once "enable" is checked, select display settings as desired.
 
 The creation of .dat files containing spectra is described
 [here](DustContinuumModels) (subsection Calculating SEDs). SEDs can be
-plotted using IDL with relative ease (will attach sample code here
-soon).
+plotted using IDL with relative ease.
