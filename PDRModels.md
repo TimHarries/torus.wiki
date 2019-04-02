@@ -1,6 +1,3 @@
-%META:TOPICINFO{author="ThomasHaworth" date="1450095387" format="1.1"
-reprev="1.3" version="1.3"}% %META:TOPICPARENT{name="TorusUserManual"}%
-
 # TORUS-3DPDR
 
 Torus is coupled with 3D-PDR (Bisbas et al. 2012, MNRAS, 427, 2100) code
