@@ -1,3 +1,5 @@
+# Torus User Manual
+
 ## Preface
 
 Exeter is home to the 3-dimensional radiative-transfer code, TORUS,
