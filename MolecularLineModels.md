@@ -112,16 +112,11 @@ will give you casa-friendly cubes
 in your input deck will give you cubes with spectral axes of Hz, RA/DEC
 spatial axes and intensities in Jy/pixel. You can also specify
 
-\== RA ==
+` RA `
 
-\== DEC ==
+` DEC `
 
 to change the reference pixel location for the spatial axes. This will
 give you cubes that definitely work with CASA, you are welcome to try
 other things (e.g. if you want to try galactic coordinates) but I have
 no idea if CASA will actually like them.
-
-I'll upload some notes on postprocessing torus datacubes with CASA
-shortly.
-
-\-- Main.DavidRundle - 02 Sep 2010
