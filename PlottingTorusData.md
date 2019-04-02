@@ -41,9 +41,7 @@ mode, and be sure the "track cursor" box is checked. As you move the
 mouse around the main display window, the line profile will auto-update
 in the profile window.
 
-  - KvisScreenShot3: \<br /\> \<img
-    src="%ATTACHURLPATH%/profilewindow.PNG" alt="profilewindow.PNG"
-    width='617' height='545' /\>
+![profilewindow.png](https://bitbucket.org/repo/4pgjrk6/images/599367781-profilewindow.png)
 
 **Auto V Zoom** scales the intensity axis on the fly depending on where
 your cursor is; uncheck this (and click **Unzoom**) to fix the y axis
@@ -51,9 +49,7 @@ display to the full range. To adjust the display settings in the profile
 window, click **Overlay** and select "axis labels." This box will pop
 up:
 
-  - KvisScreenShot4: \<br /\> \<img
-    src="%ATTACHURLPATH%/dessingcontrol.PNG" alt="dessingcontrol.PNG"
-    width='346' height='355' /\>
+![dressingcontrol.png](https://bitbucket.org/repo/4pgjrk6/images/4136410670-dressingcontrol.png)
 
 Once "enable" is checked, select display settings as desired.
 
