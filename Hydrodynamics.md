@@ -1,6 +1,3 @@
-%META:TOPICINFO{author="DavidAcreman" date="1379335875" format="1.1"
-version="1.31"}% %META:TOPICPARENT{name="TorusUserManual"}%
-
 # Hydrodynamics
 
 TORUS performs hydrodynamics calculations using a Eulerian grid-based
@@ -131,10 +128,7 @@ calculation can be restarted. In long, high resolution calculations the
 storage demands and time spent writing all of these files can be a
 problem. In particular the grid files can get very large.
 
-It is often the case that visualisation files are required more
-frequently than restart checkpoints. By using the
-\<verbatim\>vtuToGrid\</verbatim\> parameter you can specify the vtu to
-grid file ratio.
+It is often the case that visualisation files are required more frequently than restart checkpoints. By using the `vtuToGrid` parameter you can specify the vtu to grid file ratio.
 
 If you had a parameters.dat file which dumps both grid and vtu files
 every time t = 10, you could change
@@ -154,80 +148,3 @@ then you will get the same number of .grid files as in the original but
 
 then you would get the same number of vtu files as in the original
 parameters file but 10 time fewer .grid files.
-
-\-- Main.ThomasHaworth - 13 Dec 2010
-
-%META:FILEATTACHMENT{name="visit0005.png" attr="h" autoattached="1"
-comment="" date="1302598244" path="visit0005.png" size="31477"
-user="Main.ThomasHaworth" version="1"}%
-%META:FILEATTACHMENT{name="visit0004.png" attr="" autoattached="1"
-comment="" date="1302598295" path="visit0004.png" size="37774"
-user="Main.ThomasHaworth" version="1"}%
-%META:FILEATTACHMENT{name="visit0007.png" attr="h" autoattached="1"
-comment="" date="1302598211" path="visit0007.png" size="60871"
-user="Main.ThomasHaworth" version="1"}%
-%META:FILEATTACHMENT{name="plots.jpeg" attr="" autoattached="1"
-comment="" date="1303220348" path="plots.jpeg" size="35857"
-user="Main.ThomasHaworth" version="1"}%
-%META:FILEATTACHMENT{name="Overshoot.tiff" attr="" autoattached="1"
-comment="" date="1292587045" path="Overshoot.tiff" size="16236"
-user="Main.ThomasHaworth" version="1"}%
-%META:FILEATTACHMENT{name="khAMRmesh.mpeg" attr="" autoattached="1"
-comment="" date="1306253521" path="khAMRmesh.mpeg" size="7012900"
-user="Main.ThomasHaworth" version="1"}%
-%META:FILEATTACHMENT{name="longsod2.mpeg" attr="" autoattached="1"
-comment="" date="1306253579" path="longsod2.mpeg" size="23753926"
-user="Main.ThomasHaworth" version="1"}%
-%META:FILEATTACHMENT{name="visit0008.png" attr="" autoattached="1"
-comment="" date="1302598182" path="visit0008.png" size="33174"
-user="Main.ThomasHaworth" version="1"}%
-%META:FILEATTACHMENT{name="Cells.png" attr="" autoattached="1"
-comment="" date="1292503795" path="Cells.png" size="7090"
-user="Main.ThomasHaworth" version="1"}%
-%META:FILEATTACHMENT{name="rhosod2.mpeg" attr="" autoattached="1"
-comment="" date="1306253552" path="rhosod2.mpeg" size="8133720"
-user="Main.ThomasHaworth" version="1"}%
-%META:FILEATTACHMENT{name="movie.mpeg" attr="" autoattached="1"
-comment="" date="1306169211" path="movie.mpeg" size="31590806"
-user="Main.ThomasHaworth" version="1"}%
-%META:FILEATTACHMENT{name="REFLECTING.png" attr="" autoattached="1"
-comment="" date="1292594881" path="REFLECTING.png" size="4069"
-user="Main.ThomasHaworth" version="1"}%
-%META:FILEATTACHMENT{name="visit0333.png" attr="" autoattached="1"
-comment="For reference: The grid used in the above movies"
-date="1302194818" path="visit0333.png" size="39339"
-user="Main.ThomasHaworth" version="1"}%
-%META:FILEATTACHMENT{name="khAMRrho.mpeg" attr="" autoattached="1"
-comment="" date="1306253502" path="khAMRrho.mpeg" size="8699715"
-user="Main.ThomasHaworth" version="1"}%
-%META:FILEATTACHMENT{name="AMRscalinglog.mpeg" attr="" autoattached="1"
-comment="" date="1302192866" path="AMRscalinglog.mpeg" size="7022074"
-user="Main.ThomasHaworth" version="1"}%
-%META:FILEATTACHMENT{name="3DsodRho.mpeg" attr="" autoattached="1"
-comment="" date="1307095121" path="3DsodRho.mpeg" size="3906245"
-user="Main.ThomasHaworth" version="1"}%
-%META:FILEATTACHMENT{name="Overshoot.png" attr="" autoattached="1"
-comment="" date="1292587082" path="Overshoot.png" size="13669"
-user="Main.ThomasHaworth" version="1"}%
-%META:FILEATTACHMENT{name="3Dsodmesh.mpeg" attr="" autoattached="1"
-comment="" date="1307095142" path="3Dsodmesh.mpeg" size="8935239"
-user="Main.ThomasHaworth" version="1"}%
-%META:FILEATTACHMENT{name="RC2.png" attr="" autoattached="1" comment=""
-date="1292512972" path="RC2.png" size="24244" user="Main.ThomasHaworth"
-version="1"}% %META:FILEATTACHMENT{name="periodic.png" attr=""
-autoattached="1" comment="" date="1292595676" path="periodic.png"
-size="5997" user="Main.ThomasHaworth" version="1"}%
-%META:FILEATTACHMENT{name="plots.tiff" attr="" autoattached="1"
-comment="" date="1303220247" path="plots.tiff" size="17368"
-user="Main.ThomasHaworth" version="1"}%
-%META:FILEATTACHMENT{name="orangeHot.mpeg" attr="" autoattached="1"
-comment="" date="1302683735" path="orangeHot.mpeg" size="5044405"
-user="Main.ThomasHaworth" version="1"}%
-%META:FILEATTACHMENT{name="RC1.png" attr="" autoattached="1" comment=""
-date="1292512494" path="RC1.png" size="22245" user="Main.ThomasHaworth"
-version="1"}% %META:FILEATTACHMENT{name="visit0003.png" attr=""
-autoattached="1" comment="" date="1302598277" path="visit0003.png"
-size="37363" user="Main.ThomasHaworth" version="1"}%
-%META:FILEATTACHMENT{name="AMRlog.mpeg" attr="" autoattached="1"
-comment="" date="1302192836" path="AMRlog.mpeg" size="5620302"
-user="Main.ThomasHaworth" version="1"}%
