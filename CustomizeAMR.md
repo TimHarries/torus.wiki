@@ -1,8 +1,4 @@
-%META:TOPICINFO{author="DavidAcreman" date="1379513917" format="1.1"
-reprev="1.10" version="1.10"}%
-%META:TOPICPARENT{name="TorusUserManual"}%
-
-## Customizing the AMR grid
+# Customizing the AMR grid
 
 Any problems, contact Tom Haworth (<haworth@astro.ex.ac.uk>).
 
