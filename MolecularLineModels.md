@@ -1,6 +1,3 @@
-%META:TOPICINFO{author="ThomasHaworth" date="1465907676" format="1.1"
-version="1.13"}% %META:TOPICPARENT{name="TorusUserManual"}%
-
 # Molecular Line Transfer Calculations
 
 Setting **`molecularphysics T`** in the parameters file will allow the
