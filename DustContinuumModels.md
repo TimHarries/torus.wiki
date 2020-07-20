@@ -126,8 +126,6 @@ Here we list some common problems:
     is small the error on the dust emissivity will be large and the
     convergence criterion will never be triggered.
 
-<!-- end list -->
-
   - Dust sublimation. If your inner disc radius is too small then the
     dust temperature at the inner disc can exceed the dust sublimation
     temperature. In order to ensure you have a consistent inner disc
