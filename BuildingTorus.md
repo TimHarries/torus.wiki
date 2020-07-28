@@ -151,7 +151,7 @@ to clean up files from the previous build `make clean`
 
 # Troubleshooting: FITS library
 
-Torus needs access to the [cfitsio library](http://heasarc.gsfc.nasa.gov/docs/software/fitsio/fitsio.html) in order to write images and data cubes to FITS files. If you are building Torus on a Mac you can use [Homebrew](https://brew.sh) to install the cfitsio library and it will be found by the Torus install script. If the build script cannot find a cfitsio library then it will try to download and build one for you.
+Torus needs access to the [cfitsio library](http://heasarc.gsfc.nasa.gov/docs/software/fitsio/fitsio.html) in order to write images and data cubes to FITS files. If you are building Torus on a Mac you can use [Homebrew](https://brew.sh) to install the cfitsio library (`brew install cfitsio`) and it will be found by the Torus install script. If the build script cannot find a cfitsio library then it will try to download and build one for you.
 
 When using the make file directly different SYSTEMs will make different assumptions about where the FITS
 library is located. Typically the make file will look in either your
