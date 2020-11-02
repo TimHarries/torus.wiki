@@ -29,5 +29,3 @@ these are summarised below.
 | **`vturb`**         | Turbulent velocity (km/s)        | Required |
 | **`inclination`**   | Inclination of viewing vector    | 0.0      |
 | **`positionangle`** | Position angle of viewing vector | 0.0      |
-
-\-- Main.TimHarries - 24 Aug 2010
