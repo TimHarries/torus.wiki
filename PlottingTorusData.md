@@ -12,7 +12,7 @@ Output of grid data for plotting may now be made using calls to vtk\_mod subrout
 | aftersmooth.vtk  | Contains: inflow, mesh\_quality, rho, temperature, and velocity\_magnitude. |
 | rho.vtk          | Contains: inflow, mesh\_quality, rho, temperature, velocity\_magnitude.     |
 
-VTK files can be plotted with the [VisIt Visualization Tool](https://wci.llnl.gov/codes/visit/). You may also like to try [paraview](http://www.paraview.org/).
+VTK files can be plotted with the [VisIt Visualization Tool](https://visit-dav.github.io/visit-website/). You may also like to try [paraview](http://www.paraview.org/).
 
 ### FITS images
 
