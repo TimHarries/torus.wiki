@@ -3,11 +3,11 @@
 The Torus code is managed using [git](https://git-scm.com/). To
 download the latest version of the code from the repository type:
 
-`git clone https://<username>@bitbucket.org/tjharries/torus.git`
+`git clone https://bitbucket.org/tjharries/torus.git`
 
 where `<username>` is your bitbucket.org username. You will also need to download the TORUS data files, which are in a different repository:
 
-`git clone https://<username>@bitbucket.org/tjharries/torusdata.git`
+`git clone https://bitbucket.org/tjharries/torusdata.git`
 
 You will need to tell TORUS where to find its data by setting the TORUS_DATA environment variable. For example if the Torus data directory is `/home/me/myTorusStuff/torusdata` then run
 `export TORUS_DATA=/home/me/myTorusStuff/torusdata`
