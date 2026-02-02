@@ -5,7 +5,7 @@ download the latest version of the code from the repository type:
 
 `git clone https://bitbucket.org/tjharries/torus.git`
 
-where `<username>` is your bitbucket.org username. You will also need to download the TORUS data files, which are in a different repository:
+You will also need to download the TORUS data files, which are in a different repository:
 
 `git clone https://bitbucket.org/tjharries/torusdata.git`
 
@@ -17,7 +17,7 @@ depending on your shell.
 
 If you prefer to use a stable version of Torus (rather than the latest version) then you need to check out Torus and switch to the required version e.g.
 ```
-git clone https://<username>@bitbucket.org/tjharries/torus.git
+git clone https://bitbucket.org/tjharries/torus.git
 cd torus
 git checkout v4.0.1
 ```
